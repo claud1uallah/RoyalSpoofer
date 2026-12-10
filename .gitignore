@@ -1,4 +1,5 @@
-build/
-*.png
-x
-login_ui
+*
+!.gitignore
+!README.md
+!version.txt
+!RoyalSpoofer.exe
